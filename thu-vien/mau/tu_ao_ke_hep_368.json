@@ -1,0 +1,48 @@
+{
+ "du_an": "MAU tu_ao_ke_hep_368",
+ "t": 17.0,
+ "hau": 17.0,
+ "vl": {
+  "than": "BT122",
+  "canh": "BT 02",
+  "hau": "BT122",
+  "chan": "BT122"
+ },
+ "tu": [
+  {
+   "ten": "TA_T2",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 368.0,
+   "S": 400.0,
+   "C": 1977.0,
+   "kieu": "treo",
+   "chan": 0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 334.0,
+     "dot_cd": [
+      444.3,
+      905.7,
+      1367.0
+     ],
+     "canh": 1,
+     "ban_le": "T"
+    }
+   ],
+   "lot": true
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "đáy thùng cách sàn 733.0: khi đặt vào công trình sửa goc[2]=733.0",
+  "khoang 1: cánh chỉ che từ cao 1385.5 trở lên, phía dưới để hở",
+  "mặt cánh lùi 3.0 so với mép trước hông: xem là cánh lọt lòng/hông bìa che cạnh, cần kiểm tra",
+  "2 tấm CHỈ NÓC chưa có trong SPEC",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

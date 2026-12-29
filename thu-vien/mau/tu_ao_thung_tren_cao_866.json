@@ -1,0 +1,45 @@
+{
+ "du_an": "MAU tu_ao_thung_tren_cao_866",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "446 FR",
+  "canh": "PARC48 1 MẶT",
+  "hau": "446 FR",
+  "chan": "446 FR"
+ },
+ "tu": [
+  {
+   "ten": "TA1_T2",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 865.5,
+   "S": 578.5,
+   "C": 2254.0,
+   "kieu": "treo",
+   "chan": 0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 829.5,
+     "dot": [
+      963.2
+     ],
+     "dot_cd": [
+      1944.0
+     ],
+     "canh": 2
+    }
+   ],
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "đáy thùng cách sàn 670.0: khi đặt vào công trình sửa goc[2]=670.0",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

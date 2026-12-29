@@ -1,0 +1,46 @@
+{
+ "du_an": "MAU tu_vi_song_600",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC490",
+  "canh": "ACLK4454A",
+  "hau": "AC490",
+  "chan": "LK4454A"
+ },
+ "tu": [
+  {
+   "ten": "TỦ VI SÓNG",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 600.0,
+   "S": 600.0,
+   "C": 1530.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 564.0,
+     "dot_cd": [
+      438.0,
+      914.0
+     ],
+     "canh": 1
+    }
+   ],
+   "ho_dinh": 957.5
+  }
+ ],
+ "_loai": "tủ vi sóng",
+ "_sai_khac": [
+  "kieu bep_duoi nhưng nóc là tấm liền (noc=\"tam\"), không phải 2 bạ",
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 1430.0",
+  "khoang 1: không thấy lỗ chén D35 nên chưa biết bên bản lề, cần kiểm tra",
+  "phía trên cánh còn 957.5 không có cánh (hộc, hộc hở hoặc thiết bị), ho_dinh chỉ là số đo",
+  "1 tấm FIX chưa có trong SPEC"
+ ]
+}

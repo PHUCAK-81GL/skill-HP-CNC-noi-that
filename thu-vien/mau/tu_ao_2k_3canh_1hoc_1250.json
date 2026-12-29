@@ -1,0 +1,57 @@
+{
+ "du_an": "MAU tu_ao_2k_3canh_1hoc_1250",
+ "t": 17.5,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC462SC01",
+  "canh": "AC9205S",
+  "hau": "AC462SC01",
+  "chan": "ván tận dụng"
+ },
+ "tu": [
+  {
+   "ten": "TỦ ÁO 1_T1",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1250.0,
+   "S": 580.0,
+   "C": 2000.0,
+   "kieu": "dung",
+   "chan": 80.0,
+   "noc": "tam",
+   "xuong_chan": true,
+   "khoang": [
+    {
+     "r": 807.1,
+     "dot": [
+      933.7
+     ],
+     "canh": 2
+    },
+    {
+     "r": 390.4,
+     "dot_cd": [
+      380.0
+     ],
+     "hoc": [
+      {
+       "cao": 370.5,
+       "ray": "ray_bi",
+       "dai": 500.0
+      }
+     ],
+     "canh": 1,
+     "ban_le": "P"
+    }
+   ],
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "1 tấm MÓC TAY chưa có trong SPEC"
+ ]
+}

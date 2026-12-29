@@ -1,0 +1,52 @@
+{
+ "du_an": "MAU tu_thap_3canh_1237",
+ "t": 17.5,
+ "hau": 9.5,
+ "vl": {
+  "than": "VÂN GỖ",
+  "canh": "VÂN GỖ",
+  "hau": "VÂN GỖ",
+  "chan": "Color F06"
+ },
+ "tu": [
+  {
+   "ten": "TỦ THẤP_T2",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1237.5,
+   "S": 280.0,
+   "C": 845.0,
+   "kieu": "dung",
+   "chan": 50.0,
+   "noc": "tam",
+   "xuong_chan": true,
+   "khoang": [
+    {
+     "r": 798.7,
+     "dot": [
+      398.7
+     ],
+     "canh": 2
+    },
+    {
+     "r": 386.2,
+     "dot": [
+      398.7
+     ],
+     "canh": 1,
+     "ban_le": "P"
+    }
+   ],
+   "ho_dinh": 19.5,
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ thấp",
+ "_sai_khac": [
+  "nóc/đáy nhô khỏi hông trái/phải [0.0, 17.5]",
+  "1 tấm GIA GIẢM chưa có trong SPEC"
+ ]
+}

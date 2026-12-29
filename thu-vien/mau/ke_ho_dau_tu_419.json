@@ -1,0 +1,47 @@
+{
+ "du_an": "MAU ke_ho_dau_tu_419",
+ "t": 17.5,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC471SC03",
+  "canh": "AC471SC03",
+  "hau": "AC471SC03",
+  "chan": "AC471SC03"
+ },
+ "tu": [
+  {
+   "ten": "TA_T2",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 418.8,
+   "S": 570.0,
+   "C": 2450.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 383.7,
+     "dot": [
+      449.0,
+      915.5,
+      1382.0,
+      1848.5
+     ],
+     "canh": 0
+    }
+   ]
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "kieu bep_duoi nhưng nóc là tấm liền (noc=\"tam\"), không phải 2 bạ",
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 2350.0",
+  "không có cánh/mặt hộc (kệ hở)",
+  "vật liệu \"canh\" không có tấm riêng trong thùng, tạm lấy theo thân",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

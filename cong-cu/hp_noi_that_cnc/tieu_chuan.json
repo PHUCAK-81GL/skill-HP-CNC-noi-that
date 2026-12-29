@@ -1,0 +1,23 @@
+{
+ "_ghi_chu": "Do tu 7 file san xuat that (27/12/2026). Don vi mm. Muc co [KT] = can kiem tra truoc khi san xuat.",
+ "kho_vat_lieu": "../../thu-vien/vat-lieu",
+ "van": {"kho":[1220,2440],"day_than":17.5,"day_hau":9.5,"_day_gap":"17 / 17.5 / 18 tuy lo van; hau 9.5"},
+ "nesting": {"khe":7,"le":3,"xoay_van_go":false},
+ "dan_canh": {"day":1.0,"ten":"CHỈ 2P","mau":"#D63A0F","_luat":"Kich thuoc 3D = hoan thien; kich thuoc cat = 3D - 1.0 moi canh dan"},
+ "mong": {"dai":13,"ho_rong":1,"ho_day":0.1,"r_dao":2.5,"sau_hoc":14,"km_d":4,"km_cach_mep_mong":10,
+   "bang":[[300,50,50],[180,40,30],[100,30,30]],"_bang":"[be rong canh tu, rong mong, cach dau]","buoc_max":800,"so_le":60,"_sau_hoc":"[KT] = mong 13 + 1"},
+ "ranh_hau": {"rong":10,"sau":11,"mep_trong_cach_lung":17.25,"an_vao_hong":10,"qua_dau":3},
+ "tu": {"lui_lung":27,"chan":80,"do_day":30,"khoang_len_chan":600},
+ "canh": {"khe_giua":2,"khe_bien":1,"khe_lot":2,"_khe":"bep 3; canh lot trong long 1-2"},
+ "ban_le": {"D":35,"sau":13,"tam_cach_mep":22,"cach_dau":100,"cach_dau_thap":80,"_cach_dau":"80 va 100 deu gap; ban nho <700 thuong 80",
+   "so_luong":[[1000,2],[1400,3],[2050,4],[2500,5]],"ne_dot":60,"_sau":"[KT] theo hang ban le",
+   "loai":{"A":"THẲNG - Loại A","B":"CONG ÍT - Loại B","C":"CONG NHIỀU - Loại C"},"_loai":"A phu tron hong 16-17; B phu nua 7-8; C lot long"},
+ "chot_dot": {"D":5,"sau":12,"cach_mep_dot":50,"duoi_dot":2.5,"_sau":"[KT]"},
+ "cam_chot": {"cam_D":15,"tam_cam_cach_mep":34.5,"oc_D":5,"chot_go_D":8,"cach_nhau":32,"khoan_canh_D":8,"cach_dau":80,"_":"dung khi can thao roi; mac dinh dung mong"},
+ "hoc_keo": {
+   "ray_bi":{"ho":13.5,"day_cao":10,"layer":"HK RAYBI"},
+   "ray_am":{"ho":6,"day_cao":13,"layer":"HK RAY AM","bao_rong":13,"bao_sau":3,"_bao":"[KT] ABF_BAO HK_Z3: sau 3 hay chua lai 3"},
+   "ranh_day":{"nho":9.8,"cong":0.3,"sau":11},"ray_dai":[250,300,350,400,450,500,550],"day_an_hong":10,"cach_day_mat":26.5,"hop_max":250},
+ "led": {"4x8":{"rong":4.2,"layer":"ABF_LED 4X8"},"17":{"rong":17,"layer":"ABF_RANH_LED"},"cach_dau":10},
+ "layer": {"mong":"ABF_DOGBONE","khoan_moi":"ABF_KM","ranh_hau":"ABF_RANH HAU","ranh_day_hoc":"ABF_RH","coc":"ABF_D35","chot_dot":"ABF_D5","huong_mo":"ABF_HM","bao_ray":"ABF_BAO HK_Z3","nhan":"ABF_Label"}
+}

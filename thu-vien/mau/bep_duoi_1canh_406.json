@@ -1,0 +1,42 @@
+{
+ "du_an": "MAU bep_duoi_1canh_406",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "PLY-530",
+  "canh": "PARC48 1 MẶT",
+  "hau": "PLY-530",
+  "chan": "PLY-530"
+ },
+ "tu": [
+  {
+   "ten": "BẾP DƯỚI_T3",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 406.0,
+   "S": 580.0,
+   "C": 850.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "ba",
+   "ba_cao": 70.0,
+   "khoang": [
+    {
+     "r": 370.0,
+     "canh": 1,
+     "ban_le": "T"
+    }
+   ],
+   "ho_dinh": 46.0
+  }
+ ],
+ "_loai": "bếp dưới",
+ "_sai_khac": [
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 750.0",
+  "bạ có nhiều cỡ cao [70.0, 80.0]",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

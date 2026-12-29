@@ -1,0 +1,47 @@
+{
+ "du_an": "MAU tu_ao_thung_tren_2k_1250",
+ "t": 17.5,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC462SC01",
+  "canh": "AC9205S",
+  "hau": "AC462SC01",
+  "chan": "AC462SC01"
+ },
+ "tu": [
+  {
+   "ten": "TỦ ÁO 1_T2",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1250.0,
+   "S": 580.0,
+   "C": 590.0,
+   "kieu": "dung",
+   "chan": 0,
+   "do_day": 30.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 807.1,
+     "canh": 2
+    },
+    {
+     "r": 390.4,
+     "canh": 1,
+     "ban_le": "P"
+    }
+   ],
+   "ho_dinh": 18.5,
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "đáy thùng cách sàn 2000.0: khi đặt vào công trình sửa goc[2]=2000.0",
+  "1 tấm CHỈ NÓC chưa có trong SPEC",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

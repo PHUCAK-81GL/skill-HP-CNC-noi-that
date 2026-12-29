@@ -1,0 +1,46 @@
+{
+ "du_an": "MAU bep_duoi_2k_nho_784",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC490",
+  "canh": "ACLK4454A",
+  "hau": "AC490",
+  "chan": "AC490"
+ },
+ "tu": [
+  {
+   "ten": "BẾP DƯỚI_T5",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 784.0,
+   "S": 600.0,
+   "C": 870.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "ba",
+   "ba_cao": 70.0,
+   "khoang": [
+    {
+     "r": 365.0,
+     "canh": 1
+    },
+    {
+     "r": 365.0,
+     "canh": 0
+    }
+   ],
+   "ho_dinh": 21.5
+  }
+ ],
+ "_loai": "bếp dưới",
+ "_sai_khac": [
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 770.0",
+  "khoang 1: không thấy lỗ chén D35 nên chưa biết bên bản lề, cần kiểm tra",
+  "khoang 2: file không có cánh/mặt hộc riêng cho khoang này, cần kiểm tra",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

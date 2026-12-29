@@ -1,0 +1,54 @@
+{
+ "du_an": "MAU tu_ao_2k_4hoc_sau_canh_2120",
+ "t": 17.0,
+ "hau": 17.0,
+ "vl": {
+  "than": "BT122",
+  "canh": "BT 02",
+  "hau": "BT122",
+  "chan": "BT122"
+ },
+ "tu": [
+  {
+   "ten": "TA_T5",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 2119.8,
+   "S": 580.0,
+   "C": 2117.0,
+   "kieu": "dung",
+   "chan": 100.0,
+   "noc": "tam",
+   "xuong_chan": true,
+   "khoang": [
+    {
+     "r": 1034.2,
+     "canh": 2,
+     "thung_hoc": {
+      "cao": 533,
+      "cot": 2,
+      "tang": 2,
+      "ray": "ray_bi",
+      "dai": 400
+     }
+    },
+    {
+     "r": 1034.6,
+     "dot_cd": [
+      983.0
+     ],
+     "canh": 2
+    }
+   ],
+   "ho_dinh": 26.0,
+   "khe": 3.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "thùng hộc lót dựng theo chuẩn plugin (thanh giằng khác bản gốc)"
+ ]
+}

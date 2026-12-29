@@ -1,0 +1,52 @@
+{
+ "du_an": "MAU bep_tren_2k_4canh_1509",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "PLY-530",
+  "canh": "PARC48 1 MẶT",
+  "hau": "PLY-530",
+  "chan": "PLY-530"
+ },
+ "tu": [
+  {
+   "ten": "BẾP TRÊN_T5",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1509.0,
+   "S": 380.0,
+   "C": 1006.8,
+   "kieu": "treo",
+   "chan": 0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 865.0,
+     "dot": [
+      684.5
+     ],
+     "canh": 1
+    },
+    {
+     "r": 590.0,
+     "dot": [
+      476.4
+     ],
+     "canh": 2
+    }
+   ],
+   "khe": 2.0
+  }
+ ],
+ "_loai": "bếp trên",
+ "_sai_khac": [
+  "đáy phủ hết bề rộng, hông đứng trên đáy (SPEC treo/dung vẽ đáy giữa 2 hông)",
+  "đáy thùng cách sàn 1520.0: khi đặt vào công trình sửa goc[2]=1520.0",
+  "khoang 1: cánh chia 2 tầng theo chiều cao [501.4, 501.4]",
+  "khoang 1: không thấy lỗ chén D35 nên chưa biết bên bản lề, cần kiểm tra",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "du_an": "MAU tu_kho_2dot_600",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC490",
+  "canh": "ACLK4454A",
+  "hau": "AC490",
+  "chan": "AC490"
+ },
+ "tu": [
+  {
+   "ten": "TỦ KHO 2",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 600.0,
+   "S": 600.0,
+   "C": 1480.0,
+   "kieu": "treo",
+   "chan": 0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 564.0,
+     "dot": [
+      427.5,
+      873.0
+     ],
+     "canh": 1
+    }
+   ],
+   "ho_dinh": 101.0
+  }
+ ],
+ "_loai": "tủ kho",
+ "_sai_khac": [
+  "đáy thùng cách sàn 1530.0: khi đặt vào công trình sửa goc[2]=1530.0",
+  "khoang 1: cánh chia 2 tầng theo chiều cao [897.5, 477.5]",
+  "khoang 1: không thấy lỗ chén D35 nên chưa biết bên bản lề, cần kiểm tra",
+  "phía trên cánh còn 101.0 không có cánh (hộc, hộc hở hoặc thiết bị), ho_dinh chỉ là số đo",
+  "1 tấm CHỈ NÓC chưa có trong SPEC",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

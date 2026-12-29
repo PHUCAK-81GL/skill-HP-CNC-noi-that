@@ -1,0 +1,49 @@
+{
+ "du_an": "MAU bep_duoi_2mat_hoc_700",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC490",
+  "canh": "ACLK4454A",
+  "hau": "AC490",
+  "chan": "LK4454A"
+ },
+ "tu": [
+  {
+   "ten": "BẾP DƯỚI_T3",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 700.0,
+   "S": 600.0,
+   "C": 870.0,
+   "kieu": "dung",
+   "chan": 100.0,
+   "noc": "ba",
+   "ba_cao": 70.0,
+   "xuong_chan": false,
+   "khoang": [
+    {
+     "r": 664.0,
+     "hoc": [
+      {
+       "cao": 372.0
+      },
+      {
+       "cao": 372.0
+      }
+     ],
+     "canh": 0
+    }
+   ]
+  }
+ ],
+ "_loai": "bếp dưới",
+ "_sai_khac": [
+  "khoang 1: file đặt tên CÁNH cho 2 mặt xếp chồng 372.0 mm, không có lỗ chén; hiểu là mặt hộc, cần kiểm tra",
+  "khoang 1: mặt hộc cao 372.0 không xác định được loại ray, cần kiểm tra",
+  "khoang 1: mặt hộc cao 372.0 không xác định được loại ray, cần kiểm tra"
+ ]
+}

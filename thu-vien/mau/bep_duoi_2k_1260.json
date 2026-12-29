@@ -1,0 +1,55 @@
+{
+ "du_an": "MAU bep_duoi_2k_1260",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC490",
+  "canh": "ACLK4454A",
+  "hau": "AC490",
+  "chan": "LK4454A"
+ },
+ "tu": [
+  {
+   "ten": "BẾP DƯỚI_T1",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1260.0,
+   "S": 600.0,
+   "C": 870.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "ba",
+   "ba_cao": 70.0,
+   "khoang": [
+    {
+     "r": 341.0,
+     "canh": 1
+    },
+    {
+     "r": 865.0,
+     "hoc": [
+      {
+       "cao": 322.0
+      },
+      {
+       "cao": 322.0
+      }
+     ],
+     "canh": 0
+    }
+   ],
+   "ho_dinh": 21.5
+  }
+ ],
+ "_loai": "bếp dưới",
+ "_sai_khac": [
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 770.0",
+  "khoang 1: không thấy lỗ chén D35 nên chưa biết bên bản lề, cần kiểm tra",
+  "khoang 2: file đặt tên CÁNH cho 2 mặt xếp chồng 322.0 mm, không có lỗ chén; hiểu là mặt hộc, cần kiểm tra",
+  "khoang 2: mặt hộc cao 322.0 không xác định được loại ray, cần kiểm tra",
+  "khoang 2: mặt hộc cao 322.0 không xác định được loại ray, cần kiểm tra"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "du_an": "MAU tu_kho_1canh_cao_601",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "PLY-530",
+  "canh": "PARC48 1 MẶT",
+  "hau": "PLY-530",
+  "chan": "PARC48 1 MẶT"
+ },
+ "tu": [
+  {
+   "ten": "TỦ KHO",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 601.0,
+   "S": 589.9,
+   "C": 2526.5,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 565.0,
+     "dot_cd": [
+      1782.5
+     ],
+     "canh": 1,
+     "ban_le": "T"
+    }
+   ],
+   "ho_dinh": 26.5
+  }
+ ],
+ "_loai": "tủ kho",
+ "_sai_khac": [
+  "kieu bep_duoi nhưng nóc là tấm liền (noc=\"tam\"), không phải 2 bạ",
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 2426.5"
+ ]
+}

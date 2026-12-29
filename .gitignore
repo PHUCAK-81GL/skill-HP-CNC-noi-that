@@ -1,0 +1,5 @@
+thu-vien/vat-lieu/
+*.skp
+*.skb
+__pycache__/
+_backup/

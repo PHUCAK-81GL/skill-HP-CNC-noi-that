@@ -1,0 +1,39 @@
+{
+ "du_an": "MAU bep_duoi_2canh_965",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "VÁN NHỰA",
+  "canh": "ACLK4454A",
+  "hau": "VÁN NHỰA",
+  "chan": "LK4454A"
+ },
+ "tu": [
+  {
+   "ten": "BẾP DƯỚI_T4",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 965.0,
+   "S": 600.0,
+   "C": 870.0,
+   "kieu": "dung",
+   "chan": 100.0,
+   "noc": "ba",
+   "ba_cao": 70.0,
+   "xuong_chan": false,
+   "khoang": [
+    {
+     "r": 929.0,
+     "canh": 2
+    }
+   ],
+   "ho_dinh": 21.5,
+   "khe": 3.0
+  }
+ ],
+ "_loai": "bếp dưới",
+ "_sai_khac": []
+}

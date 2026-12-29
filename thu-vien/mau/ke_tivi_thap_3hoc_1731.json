@@ -1,0 +1,65 @@
+{
+ "du_an": "MAU ke_tivi_thap_3hoc_1731",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "PLY-530",
+  "canh": "PARC48 1 MẶT",
+  "hau": "PLY-530",
+  "chan": "XƯƠNG PLYWOOD"
+ },
+ "tu": [
+  {
+   "ten": "TỦ TIVI_THÙNG THẤP_T1",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1730.9,
+   "S": 485.0,
+   "C": 349.8,
+   "kieu": "dung",
+   "chan": 50.0,
+   "noc": "tam",
+   "xuong_chan": true,
+   "khoang": [
+    {
+     "r": 550.1,
+     "hoc": [
+      {
+       "cao": 261.5,
+       "ray": "ray_am",
+       "dai": 390.5
+      }
+     ],
+     "canh": 0
+    },
+    {
+     "r": 558.8,
+     "hoc": [
+      {
+       "cao": 261.5,
+       "ray": "ray_am",
+       "dai": 390.5
+      }
+     ],
+     "canh": 0
+    },
+    {
+     "r": 550.0,
+     "hoc": [
+      {
+       "cao": 261.5,
+       "ray": "ray_am",
+       "dai": 390.5
+      }
+     ],
+     "canh": 0
+    }
+   ]
+  }
+ ],
+ "_loai": "kệ tivi",
+ "_sai_khac": []
+}

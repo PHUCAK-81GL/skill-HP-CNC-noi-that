@@ -1,0 +1,44 @@
+{
+ "du_an": "MAU tu_ao_thung_tren_4canh_2200",
+ "t": 17.0,
+ "hau": 17.0,
+ "vl": {
+  "than": "BT122",
+  "canh": "BT 02",
+  "hau": "BT122",
+  "chan": "BT122"
+ },
+ "tu": [
+  {
+   "ten": "TA_T6",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 2200.0,
+   "S": 580.0,
+   "C": 583.0,
+   "kieu": "treo",
+   "chan": 0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 1074.6,
+     "canh": 2
+    },
+    {
+     "r": 1074.4,
+     "canh": 2
+    }
+   ],
+   "khe": 3.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "đáy thùng cách sàn 2132.0: khi đặt vào công trình sửa goc[2]=2132.0",
+  "2 tấm CHỈ NÓC chưa có trong SPEC",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

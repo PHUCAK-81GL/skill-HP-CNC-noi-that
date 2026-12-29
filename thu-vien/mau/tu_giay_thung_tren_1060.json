@@ -1,0 +1,44 @@
+{
+ "du_an": "MAU tu_giay_thung_tren_1060",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "PLY-530",
+  "canh": "PARC48 1 MẶT",
+  "hau": "PLY-530",
+  "chan": "PLY-530"
+ },
+ "tu": [
+  {
+   "ten": "TỦ GIÀY_T3",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1060.0,
+   "S": 580.0,
+   "C": 1277.5,
+   "kieu": "dung",
+   "chan": 0,
+   "do_day": 25.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 1024.0,
+     "dot": [
+      393.0,
+      810.5
+     ],
+     "canh": 2
+    }
+   ],
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ giày",
+ "_sai_khac": [
+  "đáy thùng cách sàn 1870.5: khi đặt vào công trình sửa goc[2]=1870.5",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}

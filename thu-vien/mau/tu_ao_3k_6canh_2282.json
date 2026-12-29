@@ -1,0 +1,62 @@
+{
+ "du_an": "MAU tu_ao_3k_6canh_2282",
+ "t": 17.5,
+ "hau": 9.5,
+ "vl": {
+  "than": "VÂN GỖ",
+  "canh": "VÂN GỖ",
+  "hau": "VÂN GỖ",
+  "chan": "Color F06"
+ },
+ "tu": [
+  {
+   "ten": "TỦ ÁO_T1",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 2282.5,
+   "S": 580.0,
+   "C": 1900.0,
+   "kieu": "dung",
+   "chan": 50.0,
+   "noc": "tam",
+   "xuong_chan": true,
+   "khoang": [
+    {
+     "r": 734.6,
+     "dot": [
+      700.5
+     ],
+     "canh": 2,
+     "thung_hoc": {
+      "cao": 300.5,
+      "cot": 1,
+      "tang": 1,
+      "ray": "ray_bi"
+     }
+    },
+    {
+     "r": 743.3,
+     "canh": 2,
+     "thung_hoc": {
+      "cao": 300.5,
+      "cot": 1,
+      "tang": 1,
+      "ray": "ray_bi"
+     }
+    },
+    {
+     "r": 734.6,
+     "canh": 2
+    }
+   ],
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "thùng hộc lót dựng theo chuẩn plugin"
+ ]
+}

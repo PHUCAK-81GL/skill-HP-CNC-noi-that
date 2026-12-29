@@ -1,0 +1,63 @@
+{
+ "du_an": "MAU tu_ao_thung_duoi_hoc_1731",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "446 FR",
+  "canh": "PARC48 1 MẶT",
+  "hau": "446 FR",
+  "chan": "PARC48 1 MẶT"
+ },
+ "tu": [
+  {
+   "ten": "TA1_T1",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 1731.5,
+   "S": 578.5,
+   "C": 670.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 840.8,
+     "hoc": [
+      {
+       "cao": 145.0,
+       "ray": "ray_am",
+       "dai": 490.0
+      }
+     ],
+     "canh": 2
+    },
+    {
+     "r": 836.7,
+     "hoc": [
+      {
+       "cao": 145.0,
+       "ray": "ray_am",
+       "dai": 490.0
+      }
+     ],
+     "canh": 2
+    }
+   ],
+   "ho_dinh": 195.0,
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "kieu bep_duoi nhưng nóc là tấm liền (noc=\"tam\"), không phải 2 bạ",
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 570.0",
+  "khoang 1: hộc thấp nhất bắt đầu cao 382.0 so với mặt đáy, không từ dưới lên",
+  "khoang 2: hộc thấp nhất bắt đầu cao 382.0 so với mặt đáy, không từ dưới lên",
+  "phía trên cánh còn 195.0 không có cánh (hộc, hộc hở hoặc thiết bị), ho_dinh chỉ là số đo",
+  "2 tấm UỐN chưa có trong SPEC",
+  "2 tấm MÓC TAY chưa có trong SPEC"
+ ]
+}

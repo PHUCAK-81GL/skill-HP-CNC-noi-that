@@ -1,0 +1,64 @@
+{
+ "du_an": "MAU tu_ao_4canh_chan_roi_2064",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC450FR",
+  "canh": "LL 2267",
+  "hau": "AC450FR",
+  "chan": "LL 2267"
+ },
+ "tu": [
+  {
+   "ten": "TA1_T3",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 2064.0,
+   "S": 576.0,
+   "C": 2200.0,
+   "kieu": "bep_duoi",
+   "chan": 100.0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 1005.0,
+     "dot": [
+      1359.0
+     ],
+     "canh": 2,
+     "thung_hoc": {
+      "cao": 232,
+      "cot": 1,
+      "tang": 1,
+      "ray": "ray_am"
+     }
+    },
+    {
+     "r": 1005.0,
+     "dot": [
+      1359.0
+     ],
+     "canh": 2,
+     "thung_hoc": {
+      "cao": 232,
+      "cot": 1,
+      "tang": 1,
+      "ray": "ray_am"
+     }
+    }
+   ],
+   "khe": 2.0
+  }
+ ],
+ "_loai": "tủ áo",
+ "_sai_khac": [
+  "kieu bep_duoi nhưng nóc là tấm liền (noc=\"tam\"), không phải 2 bạ",
+  "chân cao 100.0 là khung/len chân rời nằm dưới thùng; C đã cộng chân, thùng cao 2100.0",
+  "khoang 1: tấm ngang trong file mang tên khác, tính là đợt [['NÓC', 1359.0]]",
+  "khoang 2: tấm ngang trong file mang tên khác, tính là đợt [['NÓC', 1359.0]]",
+  "thùng hộc lót dựng theo chuẩn plugin"
+ ]
+}

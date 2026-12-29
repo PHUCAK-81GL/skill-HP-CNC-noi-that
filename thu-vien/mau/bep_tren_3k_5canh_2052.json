@@ -1,0 +1,58 @@
+{
+ "du_an": "MAU bep_tren_3k_5canh_2052",
+ "t": 18.0,
+ "hau": 9.5,
+ "vl": {
+  "than": "AC490",
+  "canh": "LL2251",
+  "hau": "AC490",
+  "chan": "AC490"
+ },
+ "tu": [
+  {
+   "ten": "BẾP TRÊN_T1",
+   "goc": [
+    0,
+    0,
+    0
+   ],
+   "R": 2052.0,
+   "S": 380.0,
+   "C": 900.0,
+   "kieu": "treo",
+   "chan": 0,
+   "noc": "tam",
+   "khoang": [
+    {
+     "r": 341.0,
+     "dot": [
+      423.0
+     ],
+     "canh": 1,
+     "ban_le": "T"
+    },
+    {
+     "r": 874.0,
+     "dot": [
+      250.0
+     ],
+     "canh": 2
+    },
+    {
+     "r": 765.0,
+     "canh": 2
+    }
+   ],
+   "khe": 3.0
+  }
+ ],
+ "_loai": "bếp trên",
+ "_sai_khac": [
+  "đáy phủ hết bề rộng, hông đứng trên đáy (SPEC treo/dung vẽ đáy giữa 2 hông)",
+  "đáy thùng cách sàn 1530.0: khi đặt vào công trình sửa goc[2]=1530.0",
+  "khoang 2: tấm ngang trong file mang tên khác, tính là đợt [['NÓC', 250.0]]",
+  "nóc/đáy nhô khỏi hông trái/phải [0.0, 138.0]",
+  "3 tấm FIX chưa có trong SPEC",
+  "vật liệu \"chan\" không có tấm riêng trong thùng, tạm lấy theo thân"
+ ]
+}
